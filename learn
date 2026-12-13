@@ -1,0 +1,31 @@
+users = [
+    {"id": 1, "name": "Budi"},
+    {"id": 2, "name": "siti"}
+]
+user_dict = {u["id"]: u["name"] for u in users}
+print (user_dict)
+
+hasil = []
+
+for p in posts:
+    if p["file"].endswith(".jpg"):
+        hasil.append({
+            "file": p["file"],
+            "pemilik": user_dict.get(p["user_id"], "Anonim")
+        })
+print(hasil)
+
+def ambil_video(uploads, creators):
+
+    creator_dict = {c["id"]: c["username"] for c in creators}
+
+    hasil = []
+    for h in uploads:
+        if h["filename"].endswith(".mp4"):
+            hasil.append({
+                "video": h["filename"],
+                "uploader": creator_dict.get(h["creator_id"], "Tidak Diketahui")
+            })
+    return hasil
+print(ambil_video(uploads, creators))
+        
