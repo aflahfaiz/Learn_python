@@ -1,0 +1,13 @@
+daily 1
+nama_pembeli = "Budi"
+uang_awal = 100000
+harga_buku = 35000
+jumlah_buku = 2
+
+total_belanja = harga_buku * jumlah_buku
+sisa_uang = uang_awal - total_belanja
+
+print(f"Pembeli: {nama_pembeli}")
+print(f"Sisa uang: Rp {sisa_uang}")
+
+daily 2
