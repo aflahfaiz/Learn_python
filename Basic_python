@@ -1,4 +1,4 @@
-daily 1
+#Daily 1
 nama_pembeli = "Budi"
 uang_awal = 100000
 harga_buku = 35000
@@ -10,4 +10,58 @@ sisa_uang = uang_awal - total_belanja
 print(f"Pembeli: {nama_pembeli}")
 print(f"Sisa uang: Rp {sisa_uang}")
 
-daily 2
+#Daily 2
+umur = 25
+punya_kartu_pelajar = True
+
+if umur < 12:
+    print("Tiket Anak: Rp 25000")
+elif umur >= 12 and umur <= 18 and punya_kartu_pelajar == True:
+    print("Tiket Pelajar: Rp 35000")
+elif umur >= 12 and umur <= 18 and punya_kartu_pelajar == False:
+    print("Tiker Reguler Remaja: Rp 45000")
+else:
+    print("Tiket Dewasa: Rp 50000")
+
+# Lebih Ringkas
+if umur < 12:
+    print("...") # kategori anak
+elif umur <= 18:
+    if punya_kartu_pelajar:
+        print("...") # kategori pelajar
+    else:
+        print("...") # kategori reguler remaja
+else:
+    print("...") # kategori dewasa
+
+# For and While
+for angka in range(1, 10, 2):
+    print(f"{angka}")
+
+hitung = 5
+
+while hitung >= 1:
+    print(f"{hitung}")
+    hitung -= 1
+
+print("Mulai!")
+
+# List & Dictionary
+nilai_ujian = [60, 85, 70, 90, 55, 80]
+
+total = 0
+for nilai in nilai_ujian:
+    if nilai >= 75:
+        total += nilai 
+
+print(f"Total nilai lulus: {total}")
+
+mahasiswa = {
+    "nama": "Raka",
+    "jurusan": "Informatika",
+    "semester": 2
+}
+
+mahasiswa["semester"] = 3
+
+print(f"{mahasiswa["nama"]} adalah mahasiswa {mahasiswa["jurusan"]} semester {mahasiswa['semester']}")
