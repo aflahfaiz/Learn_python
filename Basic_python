@@ -1,4 +1,4 @@
-#Daily 1
+# Daily 1
 nama_pembeli = "Budi"
 uang_awal = 100000
 harga_buku = 35000
@@ -10,7 +10,7 @@ sisa_uang = uang_awal - total_belanja
 print(f"Pembeli: {nama_pembeli}")
 print(f"Sisa uang: Rp {sisa_uang}")
 
-#Daily 2
+# Daily 2
 umur = 25
 punya_kartu_pelajar = True
 
@@ -65,3 +65,41 @@ mahasiswa = {
 mahasiswa["semester"] = 3
 
 print(f"{mahasiswa["nama"]} adalah mahasiswa {mahasiswa["jurusan"]} semester {mahasiswa['semester']}")
+
+# Day 3
+keranjang = [25000, 40000, 15000, 30000]
+
+total_belanja = 0
+for total in keranjang:
+    total_belanja += total
+
+if total_belanja >= 100000:
+    diskon = (total_belanja * (15/100))
+elif total_belanja >= 50000 and total_belanja < 100000:
+    diskon = (total_belanja * (5/100))
+else:
+    diskon =(total_belanja * 0)  
+
+potongan = diskon
+total_bayar = total_belanja - diskon
+
+print(f"Total belanja: Rp {total_belanja}")
+print(f"Potongan harga: Rp {potongan}")
+print(f"Total bayar: Rp {total_bayar}")
+
+# Lebih Ringkas
+keranjang = [25000, 40000, 15000, 30000]
+total_belanja = sum(keranjang)  # Fungsi bawaan Python untuk menjumlahkan isi list
+
+if total_belanja >= 100000:
+    potongan = total_belanja * 0.15
+elif total_belanja >= 50000:    # Cukup cek >= 50000 karena >= 100000 sudah dicek di atas
+    potongan = total_belanja * 0.05
+else:
+    potongan = 0                # Langsung isi 0 tanpa perlu dikali total_belanja
+
+total_bayar = total_belanja - potongan
+
+print(f"Total belanja: Rp {total_belanja}")
+print(f"Potongan harga: Rp {potongan}")
+print(f"Total bayar: Rp {total_bayar}")
