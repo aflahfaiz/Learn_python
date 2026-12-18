@@ -1,4 +1,4 @@
-# Daily 1
+# Day 1
 nama_pembeli = "Budi"
 uang_awal = 100000
 harga_buku = 35000
@@ -10,7 +10,7 @@ sisa_uang = uang_awal - total_belanja
 print(f"Pembeli: {nama_pembeli}")
 print(f"Sisa uang: Rp {sisa_uang}")
 
-# Daily 2
+# Day 2
 umur = 25
 punya_kartu_pelajar = True
 
@@ -103,3 +103,38 @@ total_bayar = total_belanja - potongan
 print(f"Total belanja: Rp {total_belanja}")
 print(f"Potongan harga: Rp {potongan}")
 print(f"Total bayar: Rp {total_bayar}")
+
+#Day 4, 5
+def cek_status(nilai):
+    if nilai >= 85:
+        return "Sangat Baik"
+    elif nilai >= 70:
+        return "Lulus"
+    else:
+        return "Tidak Lulus"
+
+daftar_mahasiswa = [
+    {"nama": "Andi", "nilai": 85},
+    {"nama": "Budi", "nilai": 60},
+    {"nama": "Citra", "nilai": 92},
+    {"nama": "Dina", "nilai": 74}
+]
+"""
+jadi (status) menyimpan rumus dari (cek_status) yang telah dibuat sebelumnya
+lalu untuk menghitung (if) itu langsung mengambil dari dictionary dengan
+nama dictionary yang telah dianamakan di (for), lalu untuk jumlah lulus
+ditambahkan dari hasil (if) jadi rumus (jumlah_lulusnya) menjorok di dalam (if)
+dan untuk status jikalau dipisah maka itu hanya akan meninggalkaan perintah diawal
+jadi gabungkan menjadi 1 baris.
+
+cek_status = (n["nilai]) X
+status = cek_status X  
+"""
+jumlah_lulus = 0
+for n in daftar_mahasiswa:
+    status = cek_status(n["nilai"])
+    if n["nilai"] >= 70:
+        jumlah_lulus += 1
+
+    print(f"{n["nama"]} - Nilai: {n["nilai"]} ({status})")
+print(f"Total mahasiswa lulus: {jumlah_lulus}")
