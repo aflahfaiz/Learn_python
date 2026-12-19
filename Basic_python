@@ -138,3 +138,19 @@ for n in daftar_mahasiswa:
 
     print(f"{n["nama"]} - Nilai: {n["nilai"]} ({status})")
 print(f"Total mahasiswa lulus: {jumlah_lulus}")
+
+#Day 6
+# Leaarn Tuple
+resolusi = (1920, 1080)
+print(f"resolusi layar: {resolusi[0]} x {resolusi[1]}")
+
+#Learn Set
+peserta = ["Andi", "Budi", "Andi", "Citra", "Budi", "Dina"]
+peserta_unik = set(peserta)
+
+print("Jumlah peserta unik:", len(peserta_unik))
+
+#Learn List Comprehension
+harga = [10000, 25000, 50000, 15000, 80000]
+harga_mahal = [h for h in harga if h > 20000]
+print(harga_mahal)
