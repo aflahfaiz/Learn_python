@@ -154,3 +154,12 @@ print("Jumlah peserta unik:", len(peserta_unik))
 harga = [10000, 25000, 50000, 15000, 80000]
 harga_mahal = [h for h in harga if h > 20000]
 print(harga_mahal)
+
+# Day 7
+angka = [3, 5, 7, 9]
+kuadrat = [( a * a ) for a in angka]
+print(kuadrat)
+
+nilai = [50, 75, 60, 85, 90, 40]
+nilai_bonus = [ n + 5 for n in nilai if n >= 70]
+print(nilai_bonus)
