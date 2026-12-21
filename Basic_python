@@ -163,3 +163,22 @@ print(kuadrat)
 nilai = [50, 75, 60, 85, 90, 40]
 nilai_bonus = [ n + 5 for n in nilai if n >= 70]
 print(nilai_bonus)
+
+# Day 8
+data_kotor = "  budi santoso, 21, teknik informatika  "
+
+rapih = data_kotor.strip()
+pisah = rapih.split(", ")
+ubah = pisah[0].title()
+
+print(f"Nama: {ubah} | Umur: {pisah[1]} | Jurusan: {pisah[2]}")
+
+def bagi_angka(a, b):
+    try:
+        A = a / b
+        return A
+    except ZeroDivisionError:
+        return "Error: Tidak bisa dibagi nol"
+
+print(bagi_angka(10, 2))
+print(bagi_angka(10, 0))
