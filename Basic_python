@@ -182,3 +182,17 @@ def bagi_angka(a, b):
 
 print(bagi_angka(10, 2))
 print(bagi_angka(10, 0))
+
+# Day 9
+def ekstrak_harga(teks):
+    teks = [nama, harga]
+    teks.strip()
+    teks.split(" - ")
+    teks.title()
+    try:
+        return f"{nama}: Rp {harga}"
+    except ZeroDivisionError:
+        return "Harga tidak valid"
+
+print(ekstrak_harga("  kopi susu - 18000  "))
+print(ekstrak_harga("  teh tarik - gratis  "))
