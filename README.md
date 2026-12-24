@@ -1,4 +1,0 @@
-import pandas as pd
-
-df = pd.read_csv("tested.csv")
-df.head()

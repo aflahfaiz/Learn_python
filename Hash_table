@@ -1,0 +1,24 @@
+kotak = [
+    ["kosong"],
+    ["kosong"],
+    ["kosong"]
+]
+
+def hash(A):
+    total = 0
+    for a in A:
+        total = total + ord(a)
+    return total % 3
+
+def tambah(data):
+    kotak[hash(data)].append(data)
+
+# def ganti(isi):
+#     kotak[hash(isi)][0] == "kosong"
+#     kotak[hash(isi)].remove("kosong")
+#     tambah(isi)
+
+print(kotak[hash("anggur")][0] == "kosong")
+# print(kotak[hash("anggur")].remove("kosong"))
+# ganti("anggur")
+print(kotak)
