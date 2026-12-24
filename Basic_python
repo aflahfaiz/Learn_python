@@ -140,7 +140,7 @@ for n in daftar_mahasiswa:
 print(f"Total mahasiswa lulus: {jumlah_lulus}")
 
 #Day 6
-# Leaarn Tuple
+# Learn Tuple
 resolusi = (1920, 1080)
 print(f"resolusi layar: {resolusi[0]} x {resolusi[1]}")
 
@@ -165,6 +165,7 @@ nilai_bonus = [ n + 5 for n in nilai if n >= 70]
 print(nilai_bonus)
 
 # Day 8
+# String manipulation and try/except
 data_kotor = "  budi santoso, 21, teknik informatika  "
 
 rapih = data_kotor.strip()
@@ -183,16 +184,46 @@ def bagi_angka(a, b):
 print(bagi_angka(10, 2))
 print(bagi_angka(10, 0))
 
-# Day 9
+# Day 9, 10
 def ekstrak_harga(teks):
-    teks = [nama, harga]
-    teks.strip()
-    teks.split(" - ")
-    teks.title()
+    teks = teks.strip()
+    teks = teks.split(" - ")
+    nama = teks[0].title()
     try:
+        harga = int(teks[1])
         return f"{nama}: Rp {harga}"
-    except ZeroDivisionError:
+    except ValueError:
         return "Harga tidak valid"
 
 print(ekstrak_harga("  kopi susu - 18000  "))
 print(ekstrak_harga("  teh tarik - gratis  "))
+
+# Day 11
+# open file, make new file , and append some in file
+with open("hobi.txt", "w") as f:
+    f.write("Membaca\n")
+    f.write("Ngoding\n")
+
+with open("hobi.txt", "a") as f:
+    f.write("Olahraga\n")
+
+try:
+    with open("hobi.txt", "r") as f:
+        for baris in f:
+            print(f"- {baris.strip()}")
+except FileNotFoundError:
+    print("File tidak ditemukan!")
+
+with open("catatan.txt", "w") as f:
+    f.write("Belajar Python\n")
+    f.write("Modul 8: Operasi File\n")
+
+with open("catatan.txt", "a") as f:
+    f.write("Target: Lulus Tahap Menengah\n")
+
+try:
+    with open("catatan.txt", "r") as f:
+        for isi in f:
+            print(f"isi: {isi.strip()}")
+except FileNotFoundError:
+    print("File tidak ditemukan")
