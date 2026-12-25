@@ -227,3 +227,20 @@ try:
             print(f"isi: {isi.strip()}")
 except FileNotFoundError:
     print("File tidak ditemukan")
+
+# Day 12 (Import math, random, datetime)
+import math
+akar = math.sqrt(144)
+bulat_atas = math.ceil(7.3)
+print(f"Akar: {akar} | Bulat atas: {bulat_atas}")
+
+import random
+peserta = ["Andi", "Budi", "Citra", "Dina"]
+pemenang = random.choice(peserta)
+no_undian = random.randint(100, 999)
+
+print(f"Pemenang: {pemenang} Nomor Undian: {no_undian}")
+
+import datetime
+sekarang = datetime.date.today()
+print(f"Tahun saat ini: {sekarang.year}")
