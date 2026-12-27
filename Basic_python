@@ -244,3 +244,5 @@ print(f"Pemenang: {pemenang} Nomor Undian: {no_undian}")
 import datetime
 sekarang = datetime.date.today()
 print(f"Tahun saat ini: {sekarang.year}")
+
+# DAy 13
