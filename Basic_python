@@ -245,4 +245,19 @@ import datetime
 sekarang = datetime.date.today()
 print(f"Tahun saat ini: {sekarang.year}")
 
-# DAy 13
+# Day 13,14
+class produk:
+    def __init__(self, nama, harga):
+        self.nama = nama
+        self.harga = harga
+
+    def info(self):
+        return f"{self.nama} - Rp {self.harga}"
+
+    def diskon(self, persen):
+        persen = self.harga - (self.harga * persen/100)
+        return int(persen)
+
+barang1 = produk("keyboard", 200000)
+print(barang1.info())
+print(f"Harga setelah diskon: Rp {barang1.diskon(10)}")
