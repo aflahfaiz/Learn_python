@@ -261,3 +261,40 @@ class produk:
 barang1 = produk("keyboard", 200000)
 print(barang1.info())
 print(f"Harga setelah diskon: Rp {barang1.diskon(10)}")
+
+# Day_15
+import datetime
+
+class Transaksi:
+    def __init__(self, nama_barang, harga, jumlah):
+        self.nama_barang = nama_barang.strip().title()
+        self.harga = harga
+        self.jumlah = jumlah
+        self.tanggal = datetime.date.today()
+
+    def total(self):
+        return self.harga * self.jumlah
+
+    def format_teks(self):
+        return f"[{self.tanggal}] {self.nama_barang} x{self.jumlah} = Rp {self.total()}"
+    
+daftar_transaksi = [
+    Transaksi("  kopi susu  ", 18000, 2),
+    Transaksi("roti bakar ", 15000, 1),
+    Transaksi("  es teh", 5000, 3)
+    ]
+
+semua_total = [t.total() for t in daftar_transaksi]
+grand_total = sum(semua_total)
+
+with open("laporan_toko.txt", "w") as f:
+    for t in daftar_transaksi:
+        f.write(t.format_teks() + "\n")
+    f.write(f"Total Pendapatan: Rp {grand_total}\n")
+
+try:
+    with open("laporan_toko.txt", "r") as f:
+        for baris in f:
+            print(baris.strip())
+except FileNotFoundError:
+    print("File laporan tidak ditemukan")
